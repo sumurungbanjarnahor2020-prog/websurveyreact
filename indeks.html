@@ -1,0 +1,201 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Survey Pengguna</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="logo">Survey<span>Hub</span></div>
+        <p>Platform Survey dan Feedback</p>
+    </header>
+
+    <main class="container">
+
+        <section class="survey-card">
+            <div class="badge">SURVEY PENGGUNA</div>
+
+            <h1>Bagikan Pendapat Anda</h1>
+            <p class="description">
+                Kami ingin mengetahui pengalaman dan pendapat Anda.
+                Silakan isi survey berikut dengan jujur.
+            </p>
+
+            <div class="progress">
+                <div class="progress-bar"></div>
+            </div>
+            <small>Survey singkat • 5 pertanyaan</small>
+
+            <form action="#" method="post">
+
+                <!-- Identitas -->
+                <div class="form-group">
+                    <label for="nama">Nama</label>
+                    <input type="text" id="nama" name="nama"
+                           placeholder="Masukkan nama Anda" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email"
+                           placeholder="contoh@email.com" required>
+                </div>
+
+                <!-- Pertanyaan 1 -->
+                <div class="question">
+                    <h3>1. Seberapa puas Anda dengan layanan kami?</h3>
+
+                    <div class="options">
+                        <label class="option">
+                            <input type="radio" name="kepuasan"
+                                   value="Sangat Puas" required>
+                            Sangat Puas
+                        </label>
+
+                        <label class="option">
+                            <input type="radio" name="kepuasan"
+                                   value="Puas">
+                            Puas
+                        </label>
+
+                        <label class="option">
+                            <input type="radio" name="kepuasan"
+                                   value="Cukup">
+                            Cukup
+                        </label>
+
+                        <label class="option">
+                            <input type="radio" name="kepuasan"
+                                   value="Tidak Puas">
+                            Tidak Puas
+                        </label>
+                    </div>
+                </div>
+
+                <!-- Pertanyaan 2 -->
+                <div class="question">
+                    <h3>2. Seberapa mudah layanan ini digunakan?</h3>
+
+                    <div class="options">
+                        <label class="option">
+                            <input type="radio" name="kemudahan"
+                                   value="Sangat Mudah" required>
+                            Sangat Mudah
+                        </label>
+
+                        <label class="option">
+                            <input type="radio" name="kemudahan"
+                                   value="Mudah">
+                            Mudah
+                        </label>
+
+                        <label class="option">
+                            <input type="radio" name="kemudahan"
+                                   value="Cukup">
+                            Cukup
+                        </label>
+
+                        <label class="option">
+                            <input type="radio" name="kemudahan"
+                                   value="Sulit">
+                            Sulit
+                        </label>
+                    </div>
+                </div>
+
+                <!-- Pertanyaan 3 -->
+                <div class="question">
+                    <h3>3. Fitur apa yang paling Anda sukai?</h3>
+
+                    <div class="options">
+                        <label class="option">
+                            <input type="checkbox" name="fitur[]"
+                                   value="Tampilan">
+                            Tampilan
+                        </label>
+
+                        <label class="option">
+                            <input type="checkbox" name="fitur[]"
+                                   value="Kemudahan">
+                            Kemudahan penggunaan
+                        </label>
+
+                        <label class="option">
+                            <input type="checkbox" name="fitur[]"
+                                   value="Kecepatan">
+                            Kecepatan
+                        </label>
+
+                        <label class="option">
+                            <input type="checkbox" name="fitur[]"
+                                   value="Fungsionalitas">
+                            Fungsionalitas
+                        </label>
+                    </div>
+                </div>
+
+                <!-- Pertanyaan 4 -->
+                <div class="question">
+                    <h3>4. Berikan penilaian Anda (1-5)</h3>
+
+                    <div class="rating">
+                        <label>
+                            <input type="radio" name="rating"
+                                   value="1" required>
+                            <span>1</span>
+                        </label>
+
+                        <label>
+                            <input type="radio" name="rating"
+                                   value="2">
+                            <span>2</span>
+                        </label>
+
+                        <label>
+                            <input type="radio" name="rating"
+                                   value="3">
+                            <span>3</span>
+                        </label>
+
+                        <label>
+                            <input type="radio" name="rating"
+                                   value="4">
+                            <span>4</span>
+                        </label>
+
+                        <label>
+                            <input type="radio" name="rating"
+                                   value="5">
+                            <span>5</span>
+                        </label>
+                    </div>
+                    <small>1 = Buruk, 5 = Sangat Baik</small>
+                </div>
+
+                <!-- Pertanyaan 5 -->
+                <div class="question">
+                    <h3>5. Apa saran Anda untuk kami?</h3>
+
+                    <textarea name="saran" rows="5"
+                              placeholder="Tuliskan saran atau masukan Anda..."></textarea>
+                </div>
+
+                <button type="submit" class="submit-btn">
+                    Kirim Survey
+                </button>
+
+            </form>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 SurveyHub. Dibuat untuk mengumpulkan feedback.</p>
+    </footer>
+
+</body>
+</html>
